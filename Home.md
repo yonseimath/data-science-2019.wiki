@@ -8,5 +8,5 @@
    - 발표
      - https://drive.google.com/open?id=1uQ5VOXBNk_Nf6V5JUXhKl2pHZY5N1wA4
 
-## 주별 과제 정리
-[[1주차]]
+## 주별 모임 내용 정리
+[[준비모임(3월23일)]]
