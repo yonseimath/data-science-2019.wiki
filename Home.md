@@ -12,7 +12,7 @@
   - 발표
     - 발표의 정석: https://drive.google.com/open?id=1uQ5VOXBNk_Nf6V5JUXhKl2pHZY5N1wA4
   - 영어에 익숙해지자
-    - 한국에서 영포자였던 미국 의대생이 공유하는 영어 공부 방법 - https://www.youtube.com/watch?v=Q-hHq2dMB48
+    - 한국에서 영포자였던 미국 의대생이 공유하는 영어 공부 방법: https://www.youtube.com/watch?v=Q-hHq2dMB48
     - 나만의 영어 단어장 만들기: https://chrome.google.com/webstore/detail/rememberry-translate-and/dipiagiiohfljcicegpgffpbnjmgjcnf?hl=en
     - 그 단어장으로 암기 학습장 만들기: https://www.vocabulary.com/
 
