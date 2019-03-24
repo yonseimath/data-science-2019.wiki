@@ -1,5 +1,8 @@
 # 수학과 데이터과학 학습 모임에 오신것을 환영합니다!
 
+## 이 모임에서 다루는 모든 내용은 웹 브라우저만을 통해서 해결 할 수 있도록 구성할 예정입니다. 웹 브라우저는 chrome을 사용해 주시고 google 계정과 연동 될 수 있도록 설정해 주세요.
+- 크롬 동기화 설정법: https://support.google.com/chrome/answer/165139?co=GENIE.Platform%3DDesktop&hl=ko
+
 ## 학습 모임의 목표
   - 인터뷰 준비 - https://zzsza.github.io/data/2018/08/30/google-colab/
   - 블로깅 or Youtube
