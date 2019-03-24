@@ -3,6 +3,7 @@
 ## 학습 모임의 목표
    - 인터뷰 준비 - https://zzsza.github.io/data/2018/08/30/google-colab/
    - 블로깅 or Youtube
+     - 블로그 글쓰기 - https://www.slideshare.net/zzsza/intro-102870757
      - 영어 논문 읽는 법 - http://gradschoolstory.net/terry/readingpapers/
      - 2분 논문 - https://www.youtube.com/user/keeroyz
    - 발표
