@@ -5,10 +5,13 @@
 
 ## 학습 모임의 목표
   - [인터뷰 준비](https://zzsza.github.io/data/2018/08/30/google-colab/)
-  - 블로깅 or Youtube
-    - [블로그 글쓰기](https://www.slideshare.net/zzsza/intro-102870757)
-    - [영어 논문 읽는 법](http://gradschoolstory.net/terry/readingpapers/)
-    - [2분 논문](https://www.youtube.com/user/keeroyz)
+  - 논문 읽어주기
+    - 블로깅
+      - [블로그 글쓰기](https://www.slideshare.net/zzsza/intro-102870757)
+      - [영어 논문 읽는 법](http://gradschoolstory.net/terry/readingpapers/)
+    - YouTube
+      - [논문 읽기 모임](https://www.youtube.com/playlist?list=PLWKf9beHi3TgstcIn8K6dI_85_ppAxzB8)
+      - [2분 논문](https://www.youtube.com/user/keeroyz)
   - 발표
     - [발표의 정석](https://drive.google.com/open?id=1uQ5VOXBNk_Nf6V5JUXhKl2pHZY5N1wA4)
   - 영어에 익숙해지자
@@ -18,3 +21,4 @@
 
 ## 주별 모임 내용 정리
 [[준비모임(3월23일)]]
+[[2주차과제(3월30일)]]
