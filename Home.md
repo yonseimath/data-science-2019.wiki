@@ -18,6 +18,8 @@
     - [한국에서 영포자였던 미국 의대생이 공유하는 영어 공부 방법](https://www.youtube.com/watch?v=Q-hHq2dMB48)
     - [나만의 영어 단어장 만들기](https://chrome.google.com/webstore/detail/rememberry-translate-and/dipiagiiohfljcicegpgffpbnjmgjcnf?hl=en)
     - [그 단어장으로 암기 학습장 만들기](https://www.vocabulary.com/)
+  - 전문가다운 지식을 갖추기
+    - [[정기적으로 확인해 보면서 읽어야 할 글 모음]]
 
 ## 주별 모임 내용 정리
 1. [[준비모임(3월23일)]]
