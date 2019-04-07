@@ -4,7 +4,10 @@
 - [크롬 동기화 설정법](https://support.google.com/chrome/answer/165139?co=GENIE.Platform%3DDesktop&hl=ko)
 
 ## 학습 모임의 목표
-  - [인터뷰 준비](https://zzsza.github.io/data/2018/08/30/google-colab/)
+  - 인터뷰 준비
+    - [데이터 사이언스 인터뷰 질문 모음집](https://zzsza.github.io/data/2018/02/17/datascience-interivew-questions/)
+    - [Deep Mind 인터뷰 내용 정리](https://docs.google.com/document/d/10bJK8S4T7sBIP-pzdQm9xRpW0HcLsrh6D047pE_kFE8/)
+    - [Top 45 Data Science Interview Questions You Must Prepare In 2019](https://www.edureka.co/blog/interview-questions/data-science-interview-questions/)
   - 논문 읽어주기
     - 블로깅
       - [블로그 글쓰기](https://www.slideshare.net/zzsza/intro-102870757)
@@ -20,6 +23,10 @@
     - [그 단어장으로 암기 학습장 만들기](https://www.vocabulary.com/)
   - 전문가다운 지식을 갖추기
     - [[정기적으로 확인해 보면서 읽어야 할 글 모음]]
+
+## 실습 환경
+  - [Google Colab](https://colab.research.google.com)
+     - [Google Colab 사용법 정리](https://zzsza.github.io/data/2018/08/30/google-colab/)
 
 ## 주별 모임 내용 정리
 1. [[준비 모임(3월23일)]]
