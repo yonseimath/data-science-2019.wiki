@@ -1,4 +1,20 @@
-# 수학과 데이터과학 학습 모임에 오신것을 환영합니다!
+# 2019년도 수학과 데이터과학 학습 모임에 오신것을 환영합니다!
+
+<details><summary>참가 멤버 명단</summary>
+
+| 이름  | 학번 | 이메일                    | medium                                    | 페이스북                                                            | github                                   |
+|-----|----|------------------------|-------------------------------------------|-----------------------------------------------------------------|------------------------------------------|
+| 김예나 | 18 | hffuf7799@gmail.com    | [link](https://medium.com/@hffuf7799)     | [link](https://www.facebook.com/profile.php?id=100005636506960) | [link](https://github.com/yenakim13)     |
+| 조규현 | 14 | whrbgus1224@gmail.com  | [link](https://medium.com/@whrbgus1224)   | [link](https://www.facebook.com/profile.php?id=100003109391988) | [link](https://github.com/whrbgus815)    |
+| 노범환 | 16 | bumani82@gmail.com     | [link](https://medium.com/@bumani82)      | [link](https://www.facebook.com/beomhwanroh)                    | [link](https://github.com/robomoan)      |
+| 김태윤 | 15 | taeyoun96@gmail.com    | [link](https://medium.com/@taeyoun96)     | [link](https://m.facebook.com/profile.php?ref=bookmarks)        | [link](https://github.com/taeyoun96)     |
+| 박수진 | 14 | iamsudinn@gmail.com    | [link](https://medium.com/@iamsudinn)     | [link](https://www.facebook.com/iamsudinn)                      | [link](https://github.com/iamsudinn)     |
+| 김원석 | 12 | onestonk@gmail.com     | [link](https://medium.com/@onestonk)      | [link](https://www.facebook.com/onestonk)                       | [link](https://github.com/kimonesuk)     |
+| 이행수 | 9  | dlgodtnzzang@naver.com | [link](https://medium.com/@hslee09)       | [link](https://www.facebook.com/dlgodtnzzang)                   | [link](https://github.com/hslee09)       |
+| 임동건 | 15 | lim.dg119@gmail.com    | [link](https://medium.com/@lim.dg119)     | [link](https://www.facebook.com/ken11995z@naver.com)            | [link](https://github.com/limdg119)      |
+| 최의용 | 7  | shjj08@gmail.com       | [link](https://medium.com/@unfinishedgod) | [link](https://www.facebook.com/shjj08)                         | [link](https://github.com/Unfinishedgod) |
+
+</details>
 
 ## 실습 환경
 > 이 모임에서 다루는 모든 내용은 웹 브라우저만을 통해서 해결 할 수 있도록 구성할 예정입니다. 웹 브라우저는 chrome을 사용해 주시고 google 계정과 연동 될 수 있도록 설정해 주세요.
