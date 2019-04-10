@@ -51,7 +51,7 @@
 ## 학습 리소스
 - [Dive into Deep Learning(한글판)](http://ko.d2l.ai) - KDnuggets이 선정한 반드시 읽어야 할 10권의 무료 머신러닝 서적 중 하나. Jupyter notebook을 통해 직접 따라해 보면서 배울 수 있습니다.  
 - [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/)  
-[초보자를 위한 Jupyter Notebook 소개 영상(유튜브)](https://www.youtube.com/watch?v=sqMYhAIaYZQ)  
+- [초보자를 위한 Jupyter Notebook 소개 영상(유튜브)](https://www.youtube.com/watch?v=sqMYhAIaYZQ)  
 
 ## 주별 모임 내용 정리
 1. [[준비 모임(3월23일)]]
