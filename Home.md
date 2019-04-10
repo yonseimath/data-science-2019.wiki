@@ -47,6 +47,7 @@
   - [[정기적으로 확인해 보면서 읽어야 할 글 모음]]
   - [구글 머신러닝 엔지니어링 실무지침서](https://developers.google.com/machine-learning/guides/rules-of-ml/)
   - [구글 머신러닝 스터디잼(중급) 가이드라인](https://docs.google.com/presentation/d/1wogLNNAOhlzHmFe6GTurpV7evbNkiKY9A4LteIDgYcw/edit?fbclid=IwAR2FbuzmBRgOnK5GmUC-Nk_BaG0pixh9ECsYXiy2vbrzoJSw256kVvcYWZU#slide=id.g554aef6412_3_184)
+  - [Hans Rosling TED 발표](https://www.ted.com/playlists/474/the_best_hans_rosling_talks_yo)
 
 ## 학습 리소스
 - [Dive into Deep Learning(한글판)](http://ko.d2l.ai) - KDnuggets이 선정한 반드시 읽어야 할 10권의 무료 머신러닝 서적 중 하나. Jupyter notebook을 통해 직접 따라해 보면서 배울 수 있습니다.  
