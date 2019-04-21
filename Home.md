@@ -50,12 +50,22 @@
   - [Hans Rosling TED 발표](https://www.ted.com/playlists/474/the_best_hans_rosling_talks_yo)
 
 ## 학습 리소스
+### 무료 온라인 학습 코스
+- [구글 머신러닝 단기집중과정](https://developers.google.com/machine-learning/crash-course/)
+  - [머신러닝 관련용어집](https://developers.google.com/machine-learning/glossary/)
+- [AWS 기계학습 코스](http://aws.training/machinelearning)
+### 서적  
+- [핸즈온 머신러닝](https://tensorflow.blog/%ED%95%B8%EC%A6%88%EC%98%A8-%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D/) - 이번 스터디의 주 교재입니다.
+  - [1판 예제들](https://github.com/ageron/handson-ml)
+  - [2판 예제들](https://github.com/ageron/handson-ml2)
 - [Dive into Deep Learning(한글판)](http://ko.d2l.ai) - KDnuggets이 선정한 반드시 읽어야 할 10권의 무료 머신러닝 서적 중 하나. Jupyter notebook을 통해 직접 따라해 보면서 배울 수 있습니다.  
 - [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/)  
+### YouTube
 - [초보자를 위한 Jupyter Notebook 소개 영상(유튜브)](https://www.youtube.com/watch?v=sqMYhAIaYZQ)  
 
 ## 주별 모임 내용 정리
 1. [[준비 모임(3월23일)]]
 1. [[2주차 과제(3월30일)]]
 1. [[3주차 과제(4월6일)]]
-1. 4주차와 5주차는 중간고사로 인해 과제가 없습니다.
+1. [[4주차 내용(4월13일)]]
+1. 5주차는 중간고사로 인해 쉽니다.
