@@ -14,6 +14,7 @@
 | 임동건 | 15 | lim.dg119@gmail.com    | [link](https://medium.com/@lim.dg119)     | [link](https://www.facebook.com/ken11995z@naver.com)            | [link](https://github.com/limdg119)      |
 | 최의용 | 7  | shjj08@gmail.com       | [link](https://medium.com/@unfinishedgod) | [link](https://www.facebook.com/shjj08)                         | [link](https://github.com/Unfinishedgod) |
 | 장용주| 14  |  yongju1264@gmail.com   | [link](https://medium.com/@yongju1264) | [link](https://www.facebook.com/lolhoho)                         | [link](https://github.com/lolhi) |
+|안시원|13|ssibongee@yonsei.ac.kr|[link](https://medium.com/@ssibongee)|[link](https://www.facebook.com/profile.php?id=100004139895588)|[link](https://github.com/ssibongee)|
 </details>
 
 ## 실습 환경
