@@ -13,7 +13,7 @@
 | 이행수 | 9  | dlgodtnzzang@gmail.com | [link](https://medium.com/@hslee09)       | [link](https://www.facebook.com/dlgodtnzzang)                   | [link](https://github.com/hslee09)       |
 | 임동건 | 15 | lim.dg119@gmail.com    | [link](https://medium.com/@lim.dg119)     | [link](https://www.facebook.com/ken11995z@naver.com)            | [link](https://github.com/limdg119)      |
 | 최의용 | 7  | shjj08@gmail.com       | [link](https://medium.com/@unfinishedgod) | [link](https://www.facebook.com/shjj08)                         | [link](https://github.com/Unfinishedgod) |
-
+| 장용주| 14  |  yongju1264@gmail.com   | [link](https://medium.com/@yongju1264) | [link](https://www.facebook.com/lolhoho)                         | [link](https://github.com/lolhi) |
 </details>
 
 ## 실습 환경
