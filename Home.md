@@ -15,6 +15,7 @@
 | 최의용 | 7  | shjj08@gmail.com       | [link](https://medium.com/@unfinishedgod) | [link](https://www.facebook.com/shjj08)                         | [link](https://github.com/Unfinishedgod) |
 | 장용주| 14  |  yongju1264@gmail.com   | [link](https://medium.com/@yongju1264) | [link](https://www.facebook.com/lolhoho)                         | [link](https://github.com/lolhi) |
 |안시원|13|ssibongee@yonsei.ac.kr|[link](https://medium.com/@ssibongee)|[link](https://www.facebook.com/profile.php?id=100004139895588)|[link](https://github.com/ssibongee)|
+|권민|13|min94913@gmail.com|[link](https://medium.com/@min94913)|[link](https://www.facebook.com/min.kwon.940913)|[link](https://github.com/min94913)|
 
 ## 실습 환경
 > 이 모임에서 다루는 모든 내용은 웹 브라우저만을 통해서 해결 할 수 있도록 구성할 예정입니다. 웹 브라우저는 chrome을 사용해 주시고 google 계정과 연동 될 수 있도록 설정해 주세요.
