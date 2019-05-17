@@ -47,10 +47,10 @@
   - [나만의 영어 단어장 만들기](https://chrome.google.com/webstore/detail/rememberry-translate-and/dipiagiiohfljcicegpgffpbnjmgjcnf?hl=en)
   - [그 단어장으로 암기 학습장 만들기](https://www.vocabulary.com/)
 - 전문가다운 지식을 갖추기
-  - [[정기적으로 확인해 보면서 읽어야 할 글 모음]]
   - [구글 머신러닝 엔지니어링 실무지침서](https://developers.google.com/machine-learning/guides/rules-of-ml/)
   - [구글 머신러닝 스터디잼(중급) 가이드라인](https://docs.google.com/presentation/d/1wogLNNAOhlzHmFe6GTurpV7evbNkiKY9A4LteIDgYcw/edit?fbclid=IwAR2FbuzmBRgOnK5GmUC-Nk_BaG0pixh9ECsYXiy2vbrzoJSw256kVvcYWZU#slide=id.g554aef6412_3_184)
   - [Hans Rosling TED 발표](https://www.ted.com/playlists/474/the_best_hans_rosling_talks_yo)
+### [[정기적으로 확인해 보면서 읽어야 할 글 모음]]
 
 ## 학습 리소스
 ### 무료 온라인 학습 코스
