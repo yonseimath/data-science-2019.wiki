@@ -50,7 +50,6 @@
   - [구글 머신러닝 엔지니어링 실무지침서](https://developers.google.com/machine-learning/guides/rules-of-ml/)
   - [구글 머신러닝 스터디잼(중급) 가이드라인](https://docs.google.com/presentation/d/1wogLNNAOhlzHmFe6GTurpV7evbNkiKY9A4LteIDgYcw/edit?fbclid=IwAR2FbuzmBRgOnK5GmUC-Nk_BaG0pixh9ECsYXiy2vbrzoJSw256kVvcYWZU#slide=id.g554aef6412_3_184)
   - [Hans Rosling TED 발표](https://www.ted.com/playlists/474/the_best_hans_rosling_talks_yo)
-### [[정기적으로 확인해 보면서 읽어야 할 글 모음]]
 
 ## 학습 리소스
 ### 무료 온라인 학습 코스
@@ -66,6 +65,7 @@
 ### YouTube
 - [초보자를 위한 Jupyter Notebook 소개 영상(유튜브)](https://www.youtube.com/watch?v=sqMYhAIaYZQ)
 - [오늘코드](https://www.youtube.com/channel/UCLR3sD0KB_dWpvcsrLP0aUg)  
+### [[정기적으로 확인해 보면서 읽어야 할 글 모음]]
 
 ## 주별 모임 내용 정리
 1. [[준비 모임(3월23일)]]
