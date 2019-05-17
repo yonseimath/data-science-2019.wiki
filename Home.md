@@ -66,6 +66,11 @@
 - [초보자를 위한 Jupyter Notebook 소개 영상(유튜브)](https://www.youtube.com/watch?v=sqMYhAIaYZQ)
 - [오늘코드](https://www.youtube.com/channel/UCLR3sD0KB_dWpvcsrLP0aUg)  
 ### [[정기적으로 확인해 보면서 읽어야 할 글 모음]]
+### 커뮤니티
+- [Keras Korea](https://www.facebook.com/groups/KerasKorea/)
+  - [Keras Korea 단톡방](https://open.kakao.com/o/g93MSBV)
+- [Tensor Flow Korea](https://www.facebook.com/groups/TensorFlowKR/)
+
 
 ## 주별 모임 내용 정리
 1. [[준비 모임(3월23일)]]
