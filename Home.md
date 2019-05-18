@@ -61,7 +61,8 @@
   - [1판 예제들](https://github.com/ageron/handson-ml)
   - [2판 예제들](https://github.com/ageron/handson-ml2)
 - [Dive into Deep Learning(한글판)](http://ko.d2l.ai) - KDnuggets이 선정한 반드시 읽어야 할 10권의 무료 머신러닝 서적 중 하나. Jupyter notebook을 통해 직접 따라해 보면서 배울 수 있습니다.  
-- [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/)  
+- [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/)
+- [R for Data Science](https://r4ds.had.co.nz/)  
 ### YouTube
 - [초보자를 위한 Jupyter Notebook 소개 영상(유튜브)](https://www.youtube.com/watch?v=sqMYhAIaYZQ)
 - [오늘코드](https://www.youtube.com/channel/UCLR3sD0KB_dWpvcsrLP0aUg)  
