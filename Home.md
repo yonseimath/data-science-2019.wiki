@@ -18,7 +18,8 @@
 |권민|13|min94913@gmail.com|[link](https://medium.com/@min94913)|[link](https://www.facebook.com/min.kwon.940913)|[link](https://github.com/min94913)|
 김동현|15|zoown13@gmail.com|[link](https://medium.com/@zoown13)|[link](https://www.facebook.com/kim.donghyun.737)|[link](https://github.com/zoown13)|
 백혜림|13|hreeee@yonsei.ac.kr|[link](https://medium.com/@hreeee)|[link](https://www.facebook.com/baekhr.marina)|[link](https://github.com/hyerimbeak)|
-
+강효정|15|begywjd@yonsei.ac.kr|[link](https://medium.com/@begywjd)|[link](https://www.facebook.com/begywjd)|[link](https://github.com/khjk)|
+김민주|17|arinkimxs2@gmail.com|[link](https://medium.com/@arinkimsx2)|[link](https://www.facebook.com/profile.php?id=100006438246509)|[link](https://github.com/MinJoooo)|
 ## 실습 환경
 > 이 모임에서 다루는 모든 내용은 웹 브라우저만을 통해서 해결 할 수 있도록 구성할 예정입니다. 웹 브라우저는 chrome을 사용해 주시고 google 계정과 연동 될 수 있도록 설정해 주세요.
 - [크롬 동기화 설정법](https://support.google.com/chrome/answer/165139?co=GENIE.Platform%3DDesktop&hl=ko)
