@@ -30,6 +30,10 @@
 ## 학습 모임의 목표
 > 이 모임의 목표는 **데이터 사이언티스트로 취직 하는 것** 입니다. 아래 글을 꼭 읽어 봅시다.
 - [데이터 사이언티스트가 되기 위해 진행한 다양한 노력들 - 변성윤](https://zzsza.github.io/diary/2019/04/05/how-to-study-datascience/)
+- 이력서와 포트폴리오 만들기
+  > 여러분을 채용하려는 사람의 입장에서 여러분이 무엇을 할 수 있는가 무엇을 스스로 학습 했는가를 손쉽게 알아볼 수 있어야 합니다.
+  - [이력서 참고](https://juliasilge.com/resume)
+  - [포트폴리오 참고](https://github.com/sajal2692/data-science-portfolio)
 - 인터뷰 준비
   - [데이터 사이언스 인터뷰 질문 모음집](https://zzsza.github.io/data/2018/02/17/datascience-interivew-questions/)
   - [Deep Mind 인터뷰 내용 정리](https://docs.google.com/document/d/10bJK8S4T7sBIP-pzdQm9xRpW0HcLsrh6D047pE_kFE8/)
